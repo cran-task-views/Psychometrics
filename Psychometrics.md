@@ -528,6 +528,9 @@ repository linked above.
     variables.
 -   `r pkg("multilevLCA")` for single-level and multilevel latent class analysis
     with covariates.
+-   `r pkg("guess")` adjusts pre-post estimates of learning on closed-ended
+    knowledge items for guessing, with standard corrections and a latent class
+    model of pre-post response transitions.
 
 ### Paired Comparisons, Rankings, Ratings:
 
